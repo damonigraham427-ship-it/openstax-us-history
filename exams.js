@@ -233,6 +233,16 @@ function renderChapters() {
   });
 }
 
+
+const TIGHT_MARKS_KEY = 'osush.marks.v1';
+function tightMarks() { try { return JSON.parse(localStorage.getItem(TIGHT_MARKS_KEY) || '{}'); } catch (e) { return {}; } }
+function tightSetMark(file, m, bg, br) {
+  const all = tightMarks();
+  if (all[file] === m) delete all[file]; else all[file] = m;
+  try { localStorage.setItem(TIGHT_MARKS_KEY, JSON.stringify(all)); } catch (e) { /* storage unavailable */ }
+  bg.className = 'markbtn g' + (all[file] === 'g' ? ' on' : '');
+  br.className = 'markbtn r' + (all[file] === 'r' ? ' on' : '');
+}
 function buildCards() {
   const wrap = document.getElementById('exam-cards');
   allExams.forEach((e, i) => {
@@ -248,6 +258,38 @@ function buildCards() {
     card.id = 'exam-' + n;
     card.dataset.category = e.category || 'General';
     card.dataset.chapter = e.chapter === undefined ? 'Other' : String(e.chapter);
+
+    if (window.TIGHT_LIST) {
+      card.className = 'exam-card tight';
+      const row = document.createElement('div');
+      row.className = 'tight-row';
+      const t = document.createElement('span');
+      t.className = 'tight-title';
+      t.textContent = e.title;
+      row.appendChild(t);
+      const marks = tightMarks();
+      const bg = document.createElement('button');
+      bg.type = 'button';
+      bg.className = 'markbtn g' + (marks[e.file] === 'g' ? ' on' : '');
+      bg.textContent = '\u2713';
+      const br = document.createElement('button');
+      br.type = 'button';
+      br.className = 'markbtn r' + (marks[e.file] === 'r' ? ' on' : '');
+      br.textContent = '\u2717';
+      bg.onclick = () => tightSetMark(e.file, 'g', bg, br);
+      br.onclick = () => tightSetMark(e.file, 'r', bg, br);
+      row.appendChild(bg);
+      row.appendChild(br);
+      const a = document.createElement('a');
+      a.className = 'start-btn tight-start';
+      a.href = 'exam.html?exam=' + encodeURIComponent(e.file);
+      a.textContent = 'Start exam';
+      row.appendChild(a);
+      card.appendChild(row);
+      wrap.appendChild(card);
+      cards.push(card);
+      return;
+    }
 
     const badge = document.createElement('span');
     badge.className = 'badge';

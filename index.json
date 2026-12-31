@@ -3,245 +3,210 @@
   {
    "file": "osush-set01.json",
    "title": "Set 1",
-   "note": "8 questions · Chapter 1",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set02.json",
    "title": "Set 2",
-   "note": "8 questions · Chapter 2",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set03.json",
    "title": "Set 3",
-   "note": "8 questions · Chapter 2 + Chapter 3",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set04.json",
    "title": "Set 4",
-   "note": "8 questions · Chapter 3 + Chapter 4",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set05.json",
    "title": "Set 5",
-   "note": "8 questions · Chapter 4 + Chapter 5",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set06.json",
    "title": "Set 6",
-   "note": "8 questions · Chapter 5",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set07.json",
    "title": "Set 7",
-   "note": "8 questions · Chapter 6",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set08.json",
    "title": "Set 8",
-   "note": "8 questions · Chapter 6 + Chapter 7",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set09.json",
    "title": "Set 9",
-   "note": "8 questions · Chapter 7 + Chapter 8",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set10.json",
    "title": "Set 10",
-   "note": "8 questions · Chapter 8 + Chapter 9",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set11.json",
    "title": "Set 11",
-   "note": "8 questions · Chapter 9 + Chapter 10",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set12.json",
    "title": "Set 12",
-   "note": "8 questions · Chapter 10 + Chapter 11",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set13.json",
    "title": "Set 13",
-   "note": "8 questions · Chapter 11",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set14.json",
    "title": "Set 14",
-   "note": "8 questions · Chapter 11 + Chapter 12",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set15.json",
    "title": "Set 15",
-   "note": "8 questions · Chapter 13",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set16.json",
    "title": "Set 16",
-   "note": "8 questions · Chapter 13 + Chapter 14",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set17.json",
    "title": "Set 17",
-   "note": "8 questions · Chapter 14 + Chapter 15",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set18.json",
    "title": "Set 18",
-   "note": "8 questions · Chapter 15 + Chapter 16",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set19.json",
    "title": "Set 19",
-   "note": "8 questions · Chapter 16 + Chapter 17",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set20.json",
    "title": "Set 20",
-   "note": "8 questions · Chapter 17 + Chapter 18",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set21.json",
    "title": "Set 21",
-   "note": "8 questions · Chapter 19",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set22.json",
    "title": "Set 22",
-   "note": "8 questions · Chapter 20",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set23.json",
    "title": "Set 23",
-   "note": "8 questions · Chapter 21",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set24.json",
    "title": "Set 24",
-   "note": "8 questions · Chapter 21 + Chapter 22",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set25.json",
    "title": "Set 25",
-   "note": "8 questions · Chapter 22 + Chapter 23",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set26.json",
    "title": "Set 26",
-   "note": "8 questions · Chapter 23 + Chapter 24",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set27.json",
    "title": "Set 27",
-   "note": "8 questions · Chapter 24 + Chapter 25",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set28.json",
    "title": "Set 28",
-   "note": "8 questions · Chapter 25 + Chapter 26",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set29.json",
    "title": "Set 29",
-   "note": "8 questions · Chapter 26 + Chapter 27",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set30.json",
    "title": "Set 30",
-   "note": "8 questions · Chapter 27 + Chapter 28",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set31.json",
    "title": "Set 31",
-   "note": "8 questions · Chapter 28 + Chapter 29",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set32.json",
    "title": "Set 32",
-   "note": "8 questions · Chapter 29 + Chapter 30",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set33.json",
    "title": "Set 33",
-   "note": "8 questions · Chapter 30 + Chapter 31",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set34.json",
    "title": "Set 34",
-   "note": "8 questions · Chapter 31 + Chapter 32",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   },
   {
    "file": "osush-set35.json",
    "title": "Set 35",
-   "note": "7 questions · Chapter 32",
    "category": "OpenStax US History",
    "chapter": "Question Sets"
   }

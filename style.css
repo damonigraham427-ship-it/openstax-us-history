@@ -145,3 +145,13 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .tp-row { border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; margin: 6px 0; }
 .tp-row-link { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 9px 10px; font-size: 15px; font-weight: 600; color: inherit; text-decoration: none; }
 .tp-row-count { color: #334155; white-space: nowrap; font-weight: 600; }
+
+.exam-card.tight { padding: .35rem .6rem; margin: .35rem 0; border-top-width: 3px; border-radius: 8px; }
+.tight-row { display: flex; align-items: center; gap: .45rem; }
+.tight-title { font-weight: 700; font-size: .95rem; margin-right: auto; }
+.markbtn { font: inherit; font-weight: 700; border: 1.5px solid #cbd5e1; background: #fff; border-radius: 6px; padding: .1rem .5rem; cursor: pointer; }
+.markbtn.g { color: #15803d; }
+.markbtn.r { color: #b91c1c; }
+.markbtn.g.on { background: #16a34a; color: #fff; border-color: #16a34a; }
+.markbtn.r.on { background: #dc2626; color: #fff; border-color: #dc2626; }
+.start-btn.tight-start { margin-top: 0; padding: .3rem .7rem; font-size: .85rem; }
