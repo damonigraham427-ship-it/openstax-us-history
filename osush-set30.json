@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What bilateral program recruited Mexican workers for U.S. agriculture?",
+   "choices": [
+    "Bracero Program",
+    "Good Neighbor Commission",
+    "Lend-Lease",
+    "Marshall Plan"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "What major strategic demand did Stalin make of his Western allies?",
+   "choices": [
+    "Transfer British colonies to the Soviet Union",
+    "Withdraw completely from Europe",
+    "Establish a second front in Western Europe",
+    "Recognize a separate fascist Germany"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "Which Pacific island's airfields provided important support for American operations against Japan?",
+   "choices": [
+    "Hokkaido",
+    "Samoa",
+    "Midway",
+    "Iwo Jima"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "What name did Truman give his postwar domestic reform agenda?",
+   "choices": [
+    "Great Society",
+    "Fair Deal",
+    "New Frontier",
+    "New Freedom"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Which major Truman proposal failed to secure congressional approval?",
+   "choices": [
+    "A new Department of Defense",
+    "An interstate commerce law",
+    "A federal minimum wage increase",
+    "National health insurance"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "What Cold War strategy sought to prevent the expansion of Soviet geopolitical influence?",
+   "choices": [
+    "Appeasement",
+    "Containment",
+    "Rollback of all alliances",
+    "Mercantilism"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "What U.S. assistance program funded Western European economic reconstruction?",
+   "choices": [
+    "Dawes Plan",
+    "Social Security",
+    "Marshall Plan",
+    "Point Four's original domestic program"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Which object marked the Soviet Union's breakthrough in artificial satellite technology in 1957?",
+   "choices": [
+    "Sputnik 1",
+    "Vanguard 1",
+    "Explorer 1",
+    "Luna 2"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 28"
+  }
+ ]
+}

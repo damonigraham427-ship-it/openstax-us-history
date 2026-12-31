@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which former baseball player became a nationally prominent revival preacher?",
+   "choices": [
+    "Babe Ruth",
+    "Jack Dempsey",
+    "Billy Sunday",
+    "Walter Johnson"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Whose psychological theories about unconscious desires contributed to changing attitudes toward sexuality?",
+   "choices": [
+    "Jane Addams",
+    "Sigmund Freud",
+    "John Dewey",
+    "Herbert Spencer"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What constitutional proposal did Alice Paul advance after the Nineteenth Amendment?",
+   "choices": [
+    "Equal Rights Amendment",
+    "Prohibition Amendment",
+    "Balanced Budget Amendment",
+    "Direct Election Amendment"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Which Sinclair Lewis novel lampooned middle-class commercial conformity?",
+   "choices": [
+    "The Age of Innocence",
+    "The Grapes of Wrath",
+    "Arrowsmith",
+    "Babbitt"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Who headed the Republican ticket in 1920?",
+   "choices": [
+    "Theodore Roosevelt",
+    "Charles Evans Hughes",
+    "Warren G. Harding",
+    "Robert La Follette"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What cabinet portfolio had Albert B. Fall held when implicated in the Teapot Dome affair?",
+   "choices": [
+    "Labor",
+    "Interior",
+    "Agriculture",
+    "State"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What public reputation characterized Calvin Coolidge's leadership?",
+   "choices": [
+    "Taciturnity and restrained government activism",
+    "Aggressive expansion of federal welfare",
+    "An extensive anti-business regulatory campaign",
+    "Constant public flamboyance"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What borrowing practice magnified stock-market losses in 1929?",
+   "choices": [
+    "Paying entirely in cash for stocks",
+    "Saving cash in banks",
+    "Buying only federally insured securities",
+    "Buying shares on margin"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 25"
+  }
+ ]
+}

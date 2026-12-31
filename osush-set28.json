@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Who would Depression-era charities have been least likely to classify as deserving of relief?",
+   "choices": [
+    "Children without homes",
+    "Speculators who lost money gambling on shares",
+    "Jobless laborers",
+    "Single mothers in poverty"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "Which protest by veterans over promised payments particularly damaged Hoover's reputation?",
+   "choices": [
+    "Bonus Army march",
+    "Pullman strike",
+    "Haymarket demonstration",
+    "March on Washington for Jobs and Freedom"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "Which institution largely declined to provide individuals with direct relief during Hoover's presidency?",
+   "choices": [
+    "Private philanthropists",
+    "Religious congregations",
+    "Local charitable groups",
+    "Federal government"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "Which development was not a typical Depression-era hardship identified for Black Americans?",
+   "choices": [
+    "Discriminatory hiring",
+    "Falling earnings of southern farm laborers",
+    "Widespread urban race riots as a defining trend",
+    "Competition from white workers for service jobs"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "Which factor was not a primary physical cause of Dust Bowl conditions?",
+   "choices": [
+    "Declining consumer demand for produce",
+    "Inadequate soil conservation",
+    "Overplowing",
+    "Severe drought"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "Which judgment best distinguishes Hoover's responsibility for the crash from his response?",
+   "choices": [
+    "He deliberately caused the crash",
+    "He abolished private markets",
+    "He did not initiate the crash but his relief response was insufficient",
+    "He funded universal direct unemployment payments immediately"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "What general principle characterized Hoover's foreign policy in the Americas?",
+   "choices": [
+    "Comprehensive prohibition of diplomatic contacts",
+    "Unconditional military intervention",
+    "Permanent territorial conquest",
+    "Cooperation and restraint from unnecessary intervention"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 25"
+  },
+  {
+   "question": "How did Roosevelt approach presenting detailed recovery policies during the presidential transition?",
+   "choices": [
+    "He canceled his planned inauguration",
+    "He waited until assuming office before implementing his program",
+    "He enacted a federal budget as president-elect",
+    "He joined Hoover's cabinet"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 26"
+  }
+ ]
+}

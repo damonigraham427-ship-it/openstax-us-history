@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What form of direct action did Greensboro students use against a segregated lunch counter?",
+   "choices": [
+    "Freedom ride",
+    "Sit-in",
+    "Mass petition",
+    "Voter-registration drive"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which organization emerged in Oakland with a revolutionary, socialist-oriented platform and an emphasis on self-defense?",
+   "choices": [
+    "National Urban League",
+    "NAACP",
+    "Southern Christian Leadership Conference",
+    "Black Panther Party"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which Chicano activist founded Denver's Crusade for Justice?",
+   "choices": [
+    "Rodolfo Corky Gonzales",
+    "Bert Corona",
+    "Jose Angel Gutierrez",
+    "Cesar Chavez"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which national student movement became prominent in opposition to the Vietnam War?",
+   "choices": [
+    "Young Americans for Freedom",
+    "Future Farmers of America",
+    "Students for a Democratic Society",
+    "National Honor Society"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which aim was not part of NOW's principal founding agenda in the chapter's account?",
+   "choices": [
+    "Ending exclusion from public life",
+    "Advancing the Equal Rights Amendment",
+    "Decriminalizing contraception specifically",
+    "Enforcing equality of opportunity"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which activist helped establish the American Indian Movement in Minneapolis?",
+   "choices": [
+    "Cesar Chavez",
+    "Tom Hayden",
+    "Russell Means",
+    "Dennis Banks"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "What did the 1973 Roe ruling historically establish before it was overturned in 2022?",
+   "choices": [
+    "A nationwide right to same-sex marriage",
+    "Constitutional protection for abortion access subject to a trimester framework",
+    "An absolute federal ban on abortion",
+    "A ban on divorce"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "What major diplomatic initiative did Nixon undertake in 1972?",
+   "choices": [
+    "A presidential visit to the People's Republic of China",
+    "Negotiation of the Marshall Plan",
+    "Recognition of the Confederacy",
+    "Withdrawal from the United Nations"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 30"
+  }
+ ]
+}

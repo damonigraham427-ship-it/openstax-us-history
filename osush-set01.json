@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Mesa Verde's surviving cliffside settlements are associated with which people?",
+   "choices": [
+    "Mississippians",
+    "Huron",
+    "Taino",
+    "Ancestral Puebloans"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "Which early Mesoamerican civilization is credited in the text with pioneering writing?",
+   "choices": [
+    "Olmec",
+    "Zapotec",
+    "Inca",
+    "Toltec"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "Which Andean empire linked its territory through an extensive engineered road network?",
+   "choices": [
+    "Moche",
+    "Inca",
+    "Maya",
+    "Aztec"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "What name describes medieval religious campaigns to recover Jerusalem and nearby sacred territory?",
+   "choices": [
+    "Thirty Years' War",
+    "Hundred Years' War",
+    "Crusades",
+    "Reformation"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "Which Italian maritime republic profited enormously from commerce with Asia?",
+   "choices": [
+    "Venice",
+    "Naples",
+    "Florence",
+    "Milan"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "The Catholic monarchs' drive for religious uniformity in Spain primarily targeted which communities?",
+   "choices": [
+    "Orthodox Christians and Anglicans",
+    "Jews and Muslims",
+    "Lutherans and Calvinists",
+    "Quakers and Huguenots"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "Which West African city became renowned for Islamic learning and trans-Saharan commerce?",
+   "choices": [
+    "Loango",
+    "Accra",
+    "Timbuktu",
+    "Benin City"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 1"
+  },
+  {
+   "question": "What particularly distinguished the later Atlantic system of slavery from many earlier African forms of bondage?",
+   "choices": [
+    "Obligations to repay a debt",
+    "Captivity resulting from warfare",
+    "Temporary service for protection",
+    "Permanent racialized hereditary status"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 1"
+  }
+ ]
+}

@@ -1,347 +1,249 @@
 {
  "exams": [
   {
-   "file": "osush-ch01-p1.json",
-   "title": "Chapter 1 — Early American civilizations and Atlantic connections",
-   "note": "8 questions",
+   "file": "osush-set01.json",
+   "title": "Set 1",
+   "note": "8 questions · Chapter 1",
    "category": "OpenStax US History",
-   "chapter": "Chapter 1"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch02-p1.json",
-   "title": "Chapter 2 — European exploration and colonization — Set 1",
-   "note": "8 questions",
+   "file": "osush-set02.json",
+   "title": "Set 2",
+   "note": "8 questions · Chapter 2",
    "category": "OpenStax US History",
-   "chapter": "Chapter 2"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch02-p2.json",
-   "title": "Chapter 2 — European exploration and colonization — Set 2",
-   "note": "2 questions",
+   "file": "osush-set03.json",
+   "title": "Set 3",
+   "note": "8 questions · Chapter 2 + Chapter 3",
    "category": "OpenStax US History",
-   "chapter": "Chapter 2"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch03-p1.json",
-   "title": "Chapter 3 — Colonial societies — Set 1",
-   "note": "8 questions",
+   "file": "osush-set04.json",
+   "title": "Set 4",
+   "note": "8 questions · Chapter 3 + Chapter 4",
    "category": "OpenStax US History",
-   "chapter": "Chapter 3"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch03-p2.json",
-   "title": "Chapter 3 — Colonial societies — Set 2",
-   "note": "2 questions",
+   "file": "osush-set05.json",
+   "title": "Set 5",
+   "note": "8 questions · Chapter 4 + Chapter 5",
    "category": "OpenStax US History",
-   "chapter": "Chapter 3"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch04-p1.json",
-   "title": "Chapter 4 — Imperial rivalry and colonial religion — Set 1",
-   "note": "8 questions",
+   "file": "osush-set06.json",
+   "title": "Set 6",
+   "note": "8 questions · Chapter 5",
    "category": "OpenStax US History",
-   "chapter": "Chapter 4"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch04-p2.json",
-   "title": "Chapter 4 — Imperial rivalry and colonial religion — Set 2",
-   "note": "2 questions",
+   "file": "osush-set07.json",
+   "title": "Set 7",
+   "note": "8 questions · Chapter 6",
    "category": "OpenStax US History",
-   "chapter": "Chapter 4"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch05-p1.json",
-   "title": "Chapter 5 — Imperial crisis — Set 1",
-   "note": "8 questions",
+   "file": "osush-set08.json",
+   "title": "Set 8",
+   "note": "8 questions · Chapter 6 + Chapter 7",
    "category": "OpenStax US History",
-   "chapter": "Chapter 5"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch05-p2.json",
-   "title": "Chapter 5 — Imperial crisis — Set 2",
-   "note": "2 questions",
+   "file": "osush-set09.json",
+   "title": "Set 9",
+   "note": "8 questions · Chapter 7 + Chapter 8",
    "category": "OpenStax US History",
-   "chapter": "Chapter 5"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch06-p1.json",
-   "title": "Chapter 6 — The American Revolution — Set 1",
-   "note": "8 questions",
+   "file": "osush-set10.json",
+   "title": "Set 10",
+   "note": "8 questions · Chapter 8 + Chapter 9",
    "category": "OpenStax US History",
-   "chapter": "Chapter 6"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch06-p2.json",
-   "title": "Chapter 6 — The American Revolution — Set 2",
-   "note": "1 questions",
+   "file": "osush-set11.json",
+   "title": "Set 11",
+   "note": "8 questions · Chapter 9 + Chapter 10",
    "category": "OpenStax US History",
-   "chapter": "Chapter 6"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch07-p1.json",
-   "title": "Chapter 7 — Founding the Republic",
-   "note": "8 questions",
+   "file": "osush-set12.json",
+   "title": "Set 12",
+   "note": "8 questions · Chapter 10 + Chapter 11",
    "category": "OpenStax US History",
-   "chapter": "Chapter 7"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch08-p1.json",
-   "title": "Chapter 8 — The early federal republic — Set 1",
-   "note": "8 questions",
+   "file": "osush-set13.json",
+   "title": "Set 13",
+   "note": "8 questions · Chapter 11",
    "category": "OpenStax US History",
-   "chapter": "Chapter 8"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch08-p2.json",
-   "title": "Chapter 8 — The early federal republic — Set 2",
-   "note": "1 questions",
+   "file": "osush-set14.json",
+   "title": "Set 14",
+   "note": "8 questions · Chapter 11 + Chapter 12",
    "category": "OpenStax US History",
-   "chapter": "Chapter 8"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch09-p1.json",
-   "title": "Chapter 9 — Industrial beginnings and social change — Set 1",
-   "note": "8 questions",
+   "file": "osush-set15.json",
+   "title": "Set 15",
+   "note": "8 questions · Chapter 13",
    "category": "OpenStax US History",
-   "chapter": "Chapter 9"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch09-p2.json",
-   "title": "Chapter 9 — Industrial beginnings and social change — Set 2",
-   "note": "1 questions",
+   "file": "osush-set16.json",
+   "title": "Set 16",
+   "note": "8 questions · Chapter 13 + Chapter 14",
    "category": "OpenStax US History",
-   "chapter": "Chapter 9"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch10-p1.json",
-   "title": "Chapter 10 — Jacksonian democracy — Set 1",
-   "note": "8 questions",
+   "file": "osush-set17.json",
+   "title": "Set 17",
+   "note": "8 questions · Chapter 14 + Chapter 15",
    "category": "OpenStax US History",
-   "chapter": "Chapter 10"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch10-p2.json",
-   "title": "Chapter 10 — Jacksonian democracy — Set 2",
-   "note": "3 questions",
+   "file": "osush-set18.json",
+   "title": "Set 18",
+   "note": "8 questions · Chapter 15 + Chapter 16",
    "category": "OpenStax US History",
-   "chapter": "Chapter 10"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch11-p1.json",
-   "title": "Chapter 11 — Westward expansion — Set 1",
-   "note": "8 questions",
+   "file": "osush-set19.json",
+   "title": "Set 19",
+   "note": "8 questions · Chapter 16 + Chapter 17",
    "category": "OpenStax US History",
-   "chapter": "Chapter 11"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch11-p2.json",
-   "title": "Chapter 11 — Westward expansion — Set 2",
-   "note": "3 questions",
+   "file": "osush-set20.json",
+   "title": "Set 20",
+   "note": "8 questions · Chapter 17 + Chapter 18",
    "category": "OpenStax US History",
-   "chapter": "Chapter 11"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch12-p1.json",
-   "title": "Chapter 12 — The cotton economy and slavery",
-   "note": "7 questions",
+   "file": "osush-set21.json",
+   "title": "Set 21",
+   "note": "8 questions · Chapter 19",
    "category": "OpenStax US History",
-   "chapter": "Chapter 12"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch13-p1.json",
-   "title": "Chapter 13 — Antebellum reform — Set 1",
-   "note": "8 questions",
+   "file": "osush-set22.json",
+   "title": "Set 22",
+   "note": "8 questions · Chapter 20",
    "category": "OpenStax US History",
-   "chapter": "Chapter 13"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch13-p2.json",
-   "title": "Chapter 13 — Antebellum reform — Set 2",
-   "note": "2 questions",
+   "file": "osush-set23.json",
+   "title": "Set 23",
+   "note": "8 questions · Chapter 21",
    "category": "OpenStax US History",
-   "chapter": "Chapter 13"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch14-p1.json",
-   "title": "Chapter 14 — Sectional crisis",
-   "note": "8 questions",
+   "file": "osush-set24.json",
+   "title": "Set 24",
+   "note": "8 questions · Chapter 21 + Chapter 22",
    "category": "OpenStax US History",
-   "chapter": "Chapter 14"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch15-p1.json",
-   "title": "Chapter 15 — The Civil War",
-   "note": "7 questions",
+   "file": "osush-set25.json",
+   "title": "Set 25",
+   "note": "8 questions · Chapter 22 + Chapter 23",
    "category": "OpenStax US History",
-   "chapter": "Chapter 15"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch16-p1.json",
-   "title": "Chapter 16 — Reconstruction",
-   "note": "8 questions",
+   "file": "osush-set26.json",
+   "title": "Set 26",
+   "note": "8 questions · Chapter 23 + Chapter 24",
    "category": "OpenStax US History",
-   "chapter": "Chapter 16"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch17-p1.json",
-   "title": "Chapter 17 — Western settlement",
-   "note": "8 questions",
+   "file": "osush-set27.json",
+   "title": "Set 27",
+   "note": "8 questions · Chapter 24 + Chapter 25",
    "category": "OpenStax US History",
-   "chapter": "Chapter 17"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch18-p1.json",
-   "title": "Chapter 18 — Industrial capitalism",
-   "note": "7 questions",
+   "file": "osush-set28.json",
+   "title": "Set 28",
+   "note": "8 questions · Chapter 25 + Chapter 26",
    "category": "OpenStax US History",
-   "chapter": "Chapter 18"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch19-p1.json",
-   "title": "Chapter 19 — Urbanization and immigration",
-   "note": "8 questions",
+   "file": "osush-set29.json",
+   "title": "Set 29",
+   "note": "8 questions · Chapter 26 + Chapter 27",
    "category": "OpenStax US History",
-   "chapter": "Chapter 19"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch20-p1.json",
-   "title": "Chapter 20 — Gilded Age politics and agrarian protest",
-   "note": "8 questions",
+   "file": "osush-set30.json",
+   "title": "Set 30",
+   "note": "8 questions · Chapter 27 + Chapter 28",
    "category": "OpenStax US History",
-   "chapter": "Chapter 20"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch21-p1.json",
-   "title": "Chapter 21 — Progressivism — Set 1",
-   "note": "8 questions",
+   "file": "osush-set31.json",
+   "title": "Set 31",
+   "note": "8 questions · Chapter 28 + Chapter 29",
    "category": "OpenStax US History",
-   "chapter": "Chapter 21"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch21-p2.json",
-   "title": "Chapter 21 — Progressivism — Set 2",
-   "note": "1 questions",
+   "file": "osush-set32.json",
+   "title": "Set 32",
+   "note": "8 questions · Chapter 29 + Chapter 30",
    "category": "OpenStax US History",
-   "chapter": "Chapter 21"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch22-p1.json",
-   "title": "Chapter 22 — Overseas expansion — Set 1",
-   "note": "8 questions",
+   "file": "osush-set33.json",
+   "title": "Set 33",
+   "note": "8 questions · Chapter 30 + Chapter 31",
    "category": "OpenStax US History",
-   "chapter": "Chapter 22"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch22-p2.json",
-   "title": "Chapter 22 — Overseas expansion — Set 2",
-   "note": "1 questions",
+   "file": "osush-set34.json",
+   "title": "Set 34",
+   "note": "8 questions · Chapter 31 + Chapter 32",
    "category": "OpenStax US History",
-   "chapter": "Chapter 22"
+   "chapter": "Question Sets"
   },
   {
-   "file": "osush-ch23-p1.json",
-   "title": "Chapter 23 — World War I — Set 1",
-   "note": "8 questions",
+   "file": "osush-set35.json",
+   "title": "Set 35",
+   "note": "7 questions · Chapter 32",
    "category": "OpenStax US History",
-   "chapter": "Chapter 23"
-  },
-  {
-   "file": "osush-ch23-p2.json",
-   "title": "Chapter 23 — World War I — Set 2",
-   "note": "2 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 23"
-  },
-  {
-   "file": "osush-ch24-p1.json",
-   "title": "Chapter 24 — The 1920s — Set 1",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 24"
-  },
-  {
-   "file": "osush-ch24-p2.json",
-   "title": "Chapter 24 — The 1920s — Set 2",
-   "note": "3 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 24"
-  },
-  {
-   "file": "osush-ch25-p1.json",
-   "title": "Chapter 25 — The Great Depression",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 25"
-  },
-  {
-   "file": "osush-ch26-p1.json",
-   "title": "Chapter 26 — The New Deal",
-   "note": "7 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 26"
-  },
-  {
-   "file": "osush-ch27-p1.json",
-   "title": "Chapter 27 — World War II",
-   "note": "5 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 27"
-  },
-  {
-   "file": "osush-ch28-p1.json",
-   "title": "Chapter 28 — Postwar America and the Cold War — Set 1",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 28"
-  },
-  {
-   "file": "osush-ch28-p2.json",
-   "title": "Chapter 28 — Postwar America and the Cold War — Set 2",
-   "note": "1 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 28"
-  },
-  {
-   "file": "osush-ch29-p1.json",
-   "title": "Chapter 29 — The 1960s — Set 1",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 29"
-  },
-  {
-   "file": "osush-ch29-p2.json",
-   "title": "Chapter 29 — The 1960s — Set 2",
-   "note": "1 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 29"
-  },
-  {
-   "file": "osush-ch30-p1.json",
-   "title": "Chapter 30 — The 1970s — Set 1",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 30"
-  },
-  {
-   "file": "osush-ch30-p2.json",
-   "title": "Chapter 30 — The 1970s — Set 2",
-   "note": "2 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 30"
-  },
-  {
-   "file": "osush-ch31-p1.json",
-   "title": "Chapter 31 — Conservatism and globalization",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 31"
-  },
-  {
-   "file": "osush-ch32-p1.json",
-   "title": "Chapter 32 — Contemporary America",
-   "note": "8 questions",
-   "category": "OpenStax US History",
-   "chapter": "Chapter 32"
+   "chapter": "Question Sets"
   }
  ]
 }

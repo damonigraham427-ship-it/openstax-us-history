@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which uprising prompted South Carolina to adopt harsher slave laws in 1740?",
+   "choices": [
+    "Bacon's Rebellion",
+    "Shays' Rebellion",
+    "Stono Rebellion",
+    "Whiskey Rebellion"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "What allegation fueled New York's 1741 trials?",
+   "choices": [
+    "French traders attempting secession",
+    "A supposed conspiracy involving enslaved people to set fires and seize power",
+    "British merchants evading customs duties",
+    "Quakers refusing to pay rent"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which movement emphasized personal conversion and emotionally powerful preaching in colonial America?",
+   "choices": [
+    "First Great Awakening",
+    "Enlightenment",
+    "Social Gospel",
+    "Transcendentalism"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which belief was not required by Enlightenment philosophy?",
+   "choices": [
+    "Reliance on observation",
+    "Confidence in reason",
+    "Belief in human progress",
+    "Rejection of all belief in God"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Why did Britain participate in successive imperial wars before 1763?",
+   "choices": [
+    "To expand its global geopolitical influence",
+    "To restore feudal government",
+    "To abandon overseas possessions",
+    "To establish American independence"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which opposition characterized the North American theater of the Seven Years' War?",
+   "choices": [
+    "Dutch traders against Sweden",
+    "Britain against France and allied Indigenous nations",
+    "American republicans against royal Britain",
+    "Spain against Portugal alone"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Why did Britain's finances strain after 1763?",
+   "choices": [
+    "Collapse of Parliament",
+    "Universal abolition of tariffs",
+    "War expenditures and the cost of maintaining colonial troops",
+    "Loss of its merchant fleet in a single storm"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "What distinguished the Sugar Act from the earlier molasses duties?",
+   "choices": [
+    "Taxation of only British farmers",
+    "Elimination of all customs charges",
+    "Prohibition of sugar cultivation",
+    "More effective enforcement against illicit imports"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 5"
+  }
+ ]
+}

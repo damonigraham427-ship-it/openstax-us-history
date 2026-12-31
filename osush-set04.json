@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "The religious Separatists who established Plymouth emerged from which larger movement?",
+   "choices": [
+    "English Puritanism",
+    "Spanish Catholicism",
+    "French Calvinism",
+    "German Lutheranism"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "Which statement about New England Puritan communities is incorrect?",
+   "choices": [
+    "Conversion testimony was important",
+    "Women were entirely barred from religious participation",
+    "Congregations maintained strict standards",
+    "Scriptural literacy mattered"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "What name describes the forced Atlantic crossing of captive Africans?",
+   "choices": [
+    "Northwest Passage",
+    "Great Awakening",
+    "Middle Passage",
+    "Overland Trail"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "Which trade medium originated among Indigenous Americans rather than European merchants?",
+   "choices": [
+    "European copper cookware",
+    "Iron axes",
+    "Glass beads of European manufacture",
+    "Wampum"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "What political change in 1660 ended England's republican interlude?",
+   "choices": [
+    "Parliament abolished monarchy",
+    "William III became king",
+    "Charles II returned as king",
+    "James II abdicated"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which religious tradition strongly shaped William Penn's colony?",
+   "choices": [
+    "Society of Friends",
+    "Roman Catholicism",
+    "Congregationalism",
+    "Anglicanism"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Why did Protestant subjects distrust James II?",
+   "choices": [
+    "They expected him to abolish the monarchy",
+    "They wanted a larger Catholic establishment",
+    "They feared that he would create a republic",
+    "They feared Catholic absolutism"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "What administrative arrangement unified several northern colonies under royal authority?",
+   "choices": [
+    "Albany Congress",
+    "Dominion of New England",
+    "Virginia Company",
+    "New England Confederation"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 4"
+  }
+ ]
+}

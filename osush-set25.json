@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Why did some countries resist Taft's dollar diplomacy?",
+   "choices": [
+    "They refused to participate in any international trade",
+    "They feared increased American control over their affairs",
+    "They sought control of U.S. currency production",
+    "They wanted to eliminate banking worldwide"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Which bilateral transaction prompted the Lodge Corollary's warning about foreign influence?",
+   "choices": [
+    "A proposed arrangement involving Mexico and Japan",
+    "A French agreement with Haiti",
+    "A Spanish agreement with Cuba",
+    "A treaty between Brazil and Britain"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Which secretary of state initially served Wilson's moral diplomacy program?",
+   "choices": [
+    "Elihu Root",
+    "John Hay",
+    "William Howard Taft",
+    "William Jennings Bryan"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which aspect of German submarine warfare raised major legal objections during World War I?",
+   "choices": [
+    "Existence of international waters",
+    "Use of naval uniforms",
+    "Failure to observe warning and protection requirements for merchant shipping",
+    "The mere invention of underwater vessels"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which wartime law targeted expression rather than supplying personnel or materials?",
+   "choices": [
+    "Sedition Act",
+    "War Industries Board measures",
+    "Food Administration measures",
+    "Selective Service Act"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which organization defended civil liberties instead of helping suppress dissent?",
+   "choices": [
+    "American Protective League",
+    "National Civil Liberties Bureau",
+    "National Security League",
+    "Committee on Public Information"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Why did rising wartime earnings not necessarily improve living standards?",
+   "choices": [
+    "Every worker stopped paying taxes",
+    "Food prices were universally frozen",
+    "Consumer prices rose rapidly",
+    "All wages were abolished"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which measure belonged to the Prohibition campaign rather than the women's suffrage campaign?",
+   "choices": [
+    "Women's wartime participation",
+    "Suffragists' public demonstrations",
+    "Lobbying of President Wilson",
+    "Volstead Act"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 23"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Who proposed restricting slavery as a condition of Missouri statehood?",
+   "choices": [
+    "Thomas Hart Benton",
+    "Jefferson Davis",
+    "James Tallmadge Jr.",
+    "Stephen Douglas"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Which free state was paired with Missouri in the 1820 compromise?",
+   "choices": [
+    "Vermont",
+    "Maine",
+    "Michigan",
+    "Wisconsin"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "In what year did the Republic of Texas win independence from Mexico?",
+   "choices": [
+    "1824",
+    "1850",
+    "1848",
+    "1836"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Where did Sam Houston's forces secure the decisive victory of the Texas Revolution?",
+   "choices": [
+    "San Jacinto",
+    "Bexar",
+    "Gonzales",
+    "Goliad"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Which was not a major obstacle to Texas annexation by the United States?",
+   "choices": [
+    "Disagreement over expanding slavery",
+    "Fear of conflict with Mexico",
+    "Concern about congressional sectional balance",
+    "General Texan belief that Americans were inferior and should be excluded"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Which foreign power shared occupation rights in the Oregon Country with the United States?",
+   "choices": [
+    "Spain",
+    "Britain",
+    "Russia",
+    "France"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Where did residents resist American occupation during the Mexican-American War?",
+   "choices": [
+    "Oregon and Idaho",
+    "Louisiana and Mississippi",
+    "California and New Mexico",
+    "Florida and Georgia"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "What principle would let territorial settlers vote on the status of slavery?",
+   "choices": [
+    "Popular sovereignty",
+    "Federal supremacy",
+    "Judicial review",
+    "Manifest destiny"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 11"
+  }
+ ]
+}

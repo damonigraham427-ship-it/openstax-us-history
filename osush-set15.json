@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which theme fits transcendentalism more closely than the evangelical revivals of the Second Great Awakening?",
+   "choices": [
+    "Church attendance",
+    "Personal religious conversion",
+    "Moral improvement",
+    "Spiritual discovery through nature"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "What did transcendentalist thinkers emphasize as a source of insight?",
+   "choices": [
+    "Government authority",
+    "Inherited aristocratic rank",
+    "The independent individual",
+    "Church hierarchy alone"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which early religious movement organized family life around strong patriarchal authority?",
+   "choices": [
+    "Latter-day Saints",
+    "Owenite socialists",
+    "Shakers",
+    "Fourierists"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which experimental Massachusetts community drew on transcendentalist ideals?",
+   "choices": [
+    "Oneida",
+    "Brook Farm",
+    "New Harmony",
+    "Amana Colonies"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which level of government initially enacted many early temperance restrictions?",
+   "choices": [
+    "Territorial governors appointed by Britain",
+    "State legislatures",
+    "International organizations",
+    "Federal courts"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "How broad was Sylvester Graham's nineteenth-century reform program?",
+   "choices": [
+    "It concerned voting law exclusively",
+    "It focused only on railway development",
+    "It addressed diet, bodily habits, and sexual conduct",
+    "It sought industrial tariffs"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "What did American colonization societies promote regarding free African Americans?",
+   "choices": [
+    "Emigration to Africa",
+    "Resettlement in western mining towns",
+    "Federal land ownership in Europe",
+    "Migration to British Canada exclusively"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which approach did Garrison generally reject in pursuing abolition?",
+   "choices": [
+    "Persuasive moral appeals",
+    "Immediate abolition",
+    "Publishing antislavery arguments",
+    "Working through electoral party politics"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 13"
+  }
+ ]
+}

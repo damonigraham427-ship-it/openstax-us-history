@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which development mainly responded to urban poverty rather than enabling the physical growth of large cities?",
+   "choices": [
+    "Improved telecommunications",
+    "Electric street illumination",
+    "Settlement houses",
+    "High-rise construction"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "What service helped working mothers through settlement houses?",
+   "choices": [
+    "Care for their children",
+    "Free suburban land",
+    "Government-funded overseas vacations",
+    "Guaranteed federal jobs"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "What economic opportunity attracted African Americans to northern cities after emancipation?",
+   "choices": [
+    "Immediate federal appointments",
+    "Universal bank loans",
+    "Free plantation ownership",
+    "Paid industrial and other wage employment"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "Which institution processed many immigrants arriving from southern and eastern Europe in the late nineteenth century?",
+   "choices": [
+    "The Federal Reserve",
+    "Ellis Island",
+    "Fort McHenry",
+    "Angel Island before its opening"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "Which affordable leisure destination was especially popular with urban workers?",
+   "choices": [
+    "Private aristocratic salons",
+    "Amusement parks",
+    "Elite opera boxes",
+    "Exclusive private country clubs"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "What financial cost could political machines impose on city inhabitants?",
+   "choices": [
+    "Lower property values exclusively",
+    "Elimination of all municipal spending",
+    "Higher taxes funding corrupt contracts",
+    "A national ban on commercial loans"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "What did Veblen criticize in his analysis of the leisure class?",
+   "choices": [
+    "Status-seeking consumption and the pursuit of material comfort",
+    "All forms of skilled manual labor",
+    "Universal public ownership of land",
+    "The practice of voting"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 19"
+  },
+  {
+   "question": "Which theory is least closely associated with the chapter's modern realist intellectual currents?",
+   "choices": [
+    "Pragmatism",
+    "Instrumentalism",
+    "Naturalism",
+    "Social Darwinism"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 19"
+  }
+ ]
+}

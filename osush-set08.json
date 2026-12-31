@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which activity was generally unavailable to women during the Revolutionary period?",
+   "choices": [
+    "Organizing fundraising",
+    "Formal elected public office",
+    "Caring for soldiers",
+    "Managing household farms"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "What political principle guided the new states after independence?",
+   "choices": [
+    "Republican self-government",
+    "Military autocracy",
+    "Colonial trusteeship",
+    "Hereditary monarchy"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 7"
+  },
+  {
+   "question": "Which term was not one of Benjamin Franklin's thirteen named virtues?",
+   "choices": [
+    "Frugality",
+    "Order",
+    "Mercy",
+    "Industry"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 7"
+  },
+  {
+   "question": "Which figure is primarily known for poetry rather than explicit advocacy of women's political or educational equality?",
+   "choices": [
+    "Judith Sargent Murray",
+    "Abigail Adams",
+    "Mercy Otis Warren",
+    "Phillis Wheatley"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 7"
+  },
+  {
+   "question": "Which state enacted Jefferson's landmark statute for religious freedom?",
+   "choices": [
+    "Georgia",
+    "Virginia",
+    "New Jersey",
+    "Connecticut"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 7"
+  },
+  {
+   "question": "Which state adopted an unusually democratic unicameral constitution in 1776?",
+   "choices": [
+    "Pennsylvania",
+    "Maryland",
+    "New York",
+    "South Carolina"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 7"
+  },
+  {
+   "question": "What legislative achievement was possible under the Articles of Confederation?",
+   "choices": [
+    "Regulating all interstate merchandise",
+    "Directly collecting federal income taxes",
+    "Compelling states to enforce all treaties",
+    "Passing ordinances governing western lands"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 7"
+  },
+  {
+   "question": "What agreement created a two-house Congress with equal state representation in one chamber and population-based representation in the other?",
+   "choices": [
+    "Three-Fifths Compromise",
+    "Compromise of 1850",
+    "Great Compromise",
+    "Missouri Compromise"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 7"
+  }
+ ]
+}

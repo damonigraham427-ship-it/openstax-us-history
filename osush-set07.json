@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which policy did General Gage pursue to suppress the Massachusetts resistance before open warfare?",
+   "choices": [
+    "Negotiation of a French alliance",
+    "Confiscation of rebel military supplies",
+    "Immediate withdrawal from North America",
+    "Recognition of colonial independence"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "Which outcome did Dunmore's offer of freedom to enslaved people who joined British forces not achieve?",
+   "choices": [
+    "Freedom for most enslaved people in the colonies",
+    "Recruitment of some enslaved men",
+    "Greater alarm among white slaveholders",
+    "Increased Patriot hostility toward Britain"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "Which feature is inconsistent with republican government?",
+   "choices": [
+    "Government through citizens' consent",
+    "Elected representatives",
+    "Public sovereignty",
+    "Hereditary royal rule"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "Which port served as Britain's principal North American military headquarters during much of the Revolution?",
+   "choices": [
+    "Savannah",
+    "Newport",
+    "New York City",
+    "Charleston"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "Which American victory encouraged France to enter the Revolutionary War openly?",
+   "choices": [
+    "Lexington",
+    "Trenton",
+    "Bunker Hill",
+    "Saratoga"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "What collective term was applied to German auxiliaries in British service?",
+   "choices": [
+    "Hessians",
+    "Minutemen",
+    "Continentals",
+    "Jacobites"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "Which Continental commander revitalized resistance in the southern theater?",
+   "choices": [
+    "Horatio Gates",
+    "Benedict Arnold",
+    "Nathanael Greene",
+    "Ethan Allen"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 6"
+  },
+  {
+   "question": "Which description best captures political loyalties during the Revolution?",
+   "choices": [
+    "Nearly everyone opposed independence",
+    "Supporters of independence, supporters of Britain, and neutral colonists coexisted",
+    "Nearly everyone favored independence",
+    "All colonies declared neutrality"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 6"
+  }
+ ]
+}

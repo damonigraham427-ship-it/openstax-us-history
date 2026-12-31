@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which kingdom pioneered fifteenth-century voyages along the western African coast?",
+   "choices": [
+    "Denmark",
+    "France",
+    "England",
+    "Portugal"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Which European power founded the earliest enduring colonies in the Americas after 1492?",
+   "choices": [
+    "Spain",
+    "France",
+    "Sweden",
+    "Netherlands"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Columbus's initial 1492 Caribbean landing occurred in which island group?",
+   "choices": [
+    "Lesser Antilles",
+    "Florida Keys",
+    "Bahamas",
+    "Bermuda"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Where did the religious movement associated with Martin Luther first gain momentum?",
+   "choices": [
+    "North Africa",
+    "Northern and central Europe",
+    "Eastern Mediterranean",
+    "Southern Italy"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "What change did English Puritans seek within their national church?",
+   "choices": [
+    "Removal of remaining Catholic practices",
+    "Restoration of papal authority",
+    "Establishment of an Orthodox hierarchy",
+    "Abolition of Bible reading"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "What domestic circumstance contributed to England's late start in American colonization?",
+   "choices": [
+    "Occupation by Portugal",
+    "Religious conflict and political instability",
+    "A shortage of coastal ports",
+    "A permanent prohibition on overseas commerce"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Early French activity in Canada centered chiefly on which commercial opportunity?",
+   "choices": [
+    "Sugar cultivation",
+    "Cotton plantations",
+    "Silver mining",
+    "Fur commerce"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "How were Spanish colonists originally rewarded with encomienda grants?",
+   "choices": [
+    "Membership in English guilds",
+    "Election by Indigenous councils",
+    "Service to the Crown",
+    "Purchase from Dutch merchants"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 2"
+  }
+ ]
+}

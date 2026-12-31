@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What obligation did Article X of the League of Nations Covenant establish?",
+   "choices": [
+    "Automatic membership for every nation",
+    "The immediate elimination of all armed forces",
+    "Respect and preservation of members' territorial integrity and political independence",
+    "Mandatory abolition of private property"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which restriction was not a Treaty of Versailles provision?",
+   "choices": [
+    "Limits on German immigration into Allied countries",
+    "German responsibility for war-related damages",
+    "Return of Alsace-Lorraine to France",
+    "German reparations"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which development was not a main postwar destabilizing factor discussed in the chapter?",
+   "choices": [
+    "Red Scare hysteria",
+    "Influenza pandemic",
+    "Inflation and economic uncertainty",
+    "The women's liberation movement"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "What broader injustice helped spark Chicago's 1919 racial violence?",
+   "choices": [
+    "A dispute about federal tariffs",
+    "Racial segregation at a public beach and the death of a Black teenager",
+    "Conflict over a presidential election",
+    "An overseas territorial dispute"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "Which 1927 feature signaled the commercial arrival of synchronized spoken dialogue in cinema?",
+   "choices": [
+    "Metropolis",
+    "The General",
+    "The Gold Rush",
+    "The Jazz Singer"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What household technology brought live sporting events to a mass national audience?",
+   "choices": [
+    "Vacuum cleaner",
+    "Electric refrigerator",
+    "Radio",
+    "Phonograph cylinders"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Who completed the celebrated first solo nonstop transatlantic flight?",
+   "choices": [
+    "Charles Lindbergh",
+    "Glenn Curtiss",
+    "Wilbur Wright",
+    "Amelia Earhart"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What subject was at the center of Tennessee's 1925 Scopes trial?",
+   "choices": [
+    "Astronomy",
+    "Evolution by natural selection",
+    "The history of the American Revolution",
+    "Classical literature"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 24"
+  }
+ ]
+}

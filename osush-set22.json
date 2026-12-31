@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What contrast does the label Gilded Age evoke?",
+   "choices": [
+    "An economy without private enterprise",
+    "Surface prosperity masking corruption and inequality",
+    "A medieval religious revival",
+    "Universal equality despite low productivity"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "What political bargain helped settle the disputed 1876 presidential election?",
+   "choices": [
+    "A permanent Democratic-Republican merger",
+    "A new presidential term for Grant",
+    "The creation of the income tax",
+    "Southern acquiescence in Hayes's victory and withdrawal of federal troops"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "What distinguished the reform-oriented Mugwumps in the 1884 election?",
+   "choices": [
+    "They broke with the Republican nominee over corruption",
+    "They founded the Populist Party",
+    "They organized the Confederate army",
+    "They defended machine patronage"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "Which president signed the Pendleton Civil Service Reform Act?",
+   "choices": [
+    "William McKinley",
+    "Ulysses S. Grant",
+    "Chester A. Arthur",
+    "Rutherford B. Hayes"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "Which organization was not part of the nineteenth-century agrarian protest movement?",
+   "choices": [
+    "Farmers' Alliance",
+    "Mugwumps",
+    "Grange",
+    "Populist Party"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "What market problem depressed farm prices and income?",
+   "choices": [
+    "Producing more crops than demand could absorb",
+    "Abolition of agricultural exports",
+    "Universal farm subsidies",
+    "Permanent scarcity of crops"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "How did authorities respond to the unemployed marchers of Coxey's Army in Washington?",
+   "choices": [
+    "They enacted all demands immediately",
+    "They provided every marcher a farm",
+    "They appointed marchers to Congress",
+    "They arrested movement leaders"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 20"
+  },
+  {
+   "question": "Which stance was not a characteristic source of William Jennings Bryan's appeal to Populists?",
+   "choices": [
+    "Advocacy for silver coinage",
+    "Sympathy for agrarian economic proposals",
+    "Support for higher protective tariffs",
+    "Connection to agricultural communities"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 20"
+  }
+ ]
+}

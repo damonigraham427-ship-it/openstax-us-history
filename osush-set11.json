@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Why was the National Road important?",
+   "choices": [
+    "It connected Savannah to Havana",
+    "It made westward travel and transport easier",
+    "It replaced the Erie Canal",
+    "It linked California directly to Alaska"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which social constituency became especially prominent in northern antislavery reform?",
+   "choices": [
+    "Royal governors",
+    "Slave-owning planters",
+    "Middle-class reformers",
+    "Southern cotton exporters"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which audience commonly sought affordable urban entertainment at Barnum's museum?",
+   "choices": [
+    "Wage earners",
+    "Large plantation owners",
+    "Diplomatic envoys",
+    "Federal judges"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Who benefited from the removal of many state property qualifications for suffrage?",
+   "choices": [
+    "All American women",
+    "Enslaved men",
+    "All Indigenous residents",
+    "White men without property"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which national politician emerged from New York's Bucktail organization?",
+   "choices": [
+    "John Tyler",
+    "Daniel Webster",
+    "Martin Van Buren",
+    "James K. Polk"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which presidential candidate received the largest popular-vote share in 1824?",
+   "choices": [
+    "Henry Clay",
+    "John Quincy Adams",
+    "William Crawford",
+    "Andrew Jackson"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "What practical effect did Jacksonian patronage have?",
+   "choices": [
+    "It transferred federal hiring to state courts",
+    "It installed supporters of the new administration in federal positions",
+    "It abolished appointed offices",
+    "It placed all federal jobs under competitive examinations"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which modern party gained its first presidency through Jackson's 1828 victory?",
+   "choices": [
+    "Democratic Party",
+    "Free Soil Party",
+    "Whig Party",
+    "Republican Party"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 10"
+  }
+ ]
+}

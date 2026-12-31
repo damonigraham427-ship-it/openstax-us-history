@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Why did the Grimké sisters' public speaking generate opposition among some abolitionists?",
+   "choices": [
+    "They addressed audiences containing both women and men",
+    "They defended slavery",
+    "They supported disfranchisement",
+    "They rejected public advocacy"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which educator argued that women's teaching and domestic roles were especially important?",
+   "choices": [
+    "Sojourner Truth",
+    "Elizabeth Cady Stanton",
+    "Lucretia Mott",
+    "Catharine Beecher"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which objective guided President Taylor in the sectional crisis?",
+   "choices": [
+    "Dividing Congress into separate nations",
+    "Acquiring Canada",
+    "Maintaining national unity",
+    "Securing Confederate independence"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 14"
+  },
+  {
+   "question": "Which statehood decision occurred later, rather than in the 1850 compromise?",
+   "choices": [
+    "Abolition of slave trading in Washington",
+    "Kansas entering as a free state",
+    "California entering as a free state",
+    "Strengthened fugitive-slave law"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 14"
+  },
+  {
+   "question": "What defining commitment united the early Republican Party?",
+   "choices": [
+    "Opposition to territorial expansion of slavery",
+    "Endorsement of the slave trade",
+    "Return to British colonial rule",
+    "Extension of slavery nationwide"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 14"
+  },
+  {
+   "question": "How did proslavery Missourians interfere in Kansas territorial politics?",
+   "choices": [
+    "They founded an antislavery legislature",
+    "They boycotted all territorial elections",
+    "They organized a campaign against statehood",
+    "They helped produce a proslavery legislature through election interference"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 14"
+  },
+  {
+   "question": "What legal argument supported Dred Scott's claim to freedom?",
+   "choices": [
+    "His ownership of western land",
+    "His election to Congress",
+    "His residence in jurisdictions where slavery was prohibited",
+    "His military pension"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 14"
+  },
+  {
+   "question": "Which claim misrepresents the outcome of the 1858 Illinois debates?",
+   "choices": [
+    "Lincoln gained national attention",
+    "Lincoln championed Douglas's doctrine of popular sovereignty",
+    "The debates attracted nationwide interest",
+    "Douglas retained his Senate seat"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 14"
+  }
+ ]
+}

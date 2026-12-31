@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What process brought maize to Europe and horses to the Americas?",
+   "choices": [
+    "Industrial Revolution",
+    "Columbian Exchange",
+    "Great Migration",
+    "Atlantic Charter"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Why did newly introduced Eurasian diseases devastate Indigenous American communities?",
+   "choices": [
+    "Little prior exposure and immunity",
+    "A continent-wide shortage of water",
+    "Exclusively urban living",
+    "An absence of agricultural settlements"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Spain's elimination of a French foothold in Florida sought to protect what interest?",
+   "choices": [
+    "Dutch control of Hudson River trade",
+    "Portuguese sovereignty in Brazil",
+    "Access to Canadian wheat farms",
+    "Security of Spanish Atlantic shipping"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "Why did Spain invest in a large stone fortress at St. Augustine?",
+   "choices": [
+    "To manufacture textiles",
+    "To house a new colonial legislature",
+    "To defend its colonial territory from rival empires",
+    "To establish a university"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "What incentive did the patroon system offer wealthy Dutch investors?",
+   "choices": [
+    "Monopolies over Spanish sugar",
+    "Large estates in return for settling colonists",
+    "Freehold farms for every sailor",
+    "Tax-free voyages to India"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "Which Catholic missionaries became prominent in New France?",
+   "choices": [
+    "Jesuits",
+    "Benedictines",
+    "Cistercians",
+    "Dominicans"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "Which export became central to Virginia and Maryland's early economy?",
+   "choices": [
+    "Indigo",
+    "Wheat",
+    "Tobacco",
+    "Rice"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "What grievance drew many frontier settlers into Bacon's Rebellion?",
+   "choices": [
+    "A ban on indentured labor",
+    "New limits on religious worship",
+    "Prohibition of tobacco exports",
+    "Restricted access to additional Indigenous lands"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 3"
+  }
+ ]
+}

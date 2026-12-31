@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What federal policy triggered the South Carolina nullification confrontation?",
+   "choices": [
+    "Protective import tariffs",
+    "National banking deposits",
+    "Federal land surveying",
+    "Military pensions"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "What did Jackson do when Congress approved an early renewal of the national bank charter?",
+   "choices": [
+    "Referred it to a popular referendum",
+    "Rejected the bill through a veto",
+    "Signed it immediately",
+    "Transferred the bank to Britain"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which prejudiced assumption helped justify dispossession in the 1820s?",
+   "choices": [
+    "Native cultures were universally celebrated",
+    "Native land title was universally respected",
+    "Indigenous nations were considered equal sovereign partners by all settlers",
+    "Indigenous peoples were considered uncivilized by many white Americans"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "What broader attitude did the Indian Removal Act reflect?",
+   "choices": [
+    "Universal opposition to western settlement",
+    "Commitment to permanent tribal sovereignty",
+    "Widespread anti-Indigenous racism and demand for land",
+    "Efforts to end cotton plantations"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which party nominated the victorious William Henry Harrison in 1840?",
+   "choices": [
+    "Whig Party",
+    "Know-Nothing Party",
+    "Republican Party",
+    "Democratic Party"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which trend ran contrary to the Jacksonian-era expansion of white male democracy?",
+   "choices": [
+    "Competition between Whigs and Democrats",
+    "More organized mass parties",
+    "Expansion of Black voting rights",
+    "Higher turnout"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "What region did Spain cede under the 1819 transcontinental treaty?",
+   "choices": [
+    "Puerto Rico",
+    "Florida",
+    "Baja California",
+    "Cuba"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Which name was used for James Long's briefly proclaimed independent Texas republic?",
+   "choices": [
+    "Republic of California",
+    "Republic of the Rio Grande",
+    "State of Deseret",
+    "Republic of Texas"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 11"
+  }
+ ]
+}
