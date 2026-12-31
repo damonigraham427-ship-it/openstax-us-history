@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "What economic action did the First Continental Congress endorse?",
+   "choices": [
+    "A permanent end to colonial shipping",
+    "A tax on American tea exports",
+    "Free trade with Parliament",
+    "A coordinated boycott of British imports"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "Which colony's resistance resolutions helped shape the First Continental Congress's demands?",
+   "choices": [
+    "South Carolina",
+    "Massachusetts",
+    "Georgia",
+    "Delaware"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 5"
+  }
+ ]
+}

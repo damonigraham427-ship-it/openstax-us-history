@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "Why did Britain participate in successive imperial wars before 1763?",
+   "choices": [
+    "To expand its global geopolitical influence",
+    "To restore feudal government",
+    "To abandon overseas possessions",
+    "To establish American independence"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which opposition characterized the North American theater of the Seven Years' War?",
+   "choices": [
+    "Dutch traders against Sweden",
+    "Britain against France and allied Indigenous nations",
+    "American republicans against royal Britain",
+    "Spain against Portugal alone"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 4"
+  }
+ ]
+}

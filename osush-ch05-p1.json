@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Why did Britain's finances strain after 1763?",
+   "choices": [
+    "Collapse of Parliament",
+    "Universal abolition of tariffs",
+    "War expenditures and the cost of maintaining colonial troops",
+    "Loss of its merchant fleet in a single storm"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "What distinguished the Sugar Act from the earlier molasses duties?",
+   "choices": [
+    "Taxation of only British farmers",
+    "Elimination of all customs charges",
+    "Prohibition of sugar cultivation",
+    "More effective enforcement against illicit imports"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "Which measure exceeded the stated objectives of the Stamp Act?",
+   "choices": [
+    "Helping finance imperial defense",
+    "Raising funds from printed documents",
+    "Invalidating every existing colonial self-government law",
+    "Extending parliamentary fiscal authority"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "How did the Sons of Liberty publicize opposition to stamp duties?",
+   "choices": [
+    "Petitions supporting the new duties",
+    "Boycotts of colonial-made clothing",
+    "Organizing royal governors' meetings",
+    "Public protests including effigies of officials"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "What was not an intended objective of the Townshend program?",
+   "choices": [
+    "Reducing assembly dependence of officials",
+    "Uniting Americans against Parliament",
+    "Increasing royal oversight",
+    "Collecting customs revenue"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "What helped spread support for Massachusetts's circular letter?",
+   "choices": [
+    "A minister's threat to dissolve assemblies that endorsed it",
+    "A new alliance with Spain",
+    "The repeal of all British tariffs",
+    "The signing of the Treaty of Paris"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "What did colonists particularly resent about Britain's response to the Gaspee incident?",
+   "choices": [
+    "Perceived expansion of imperial judicial authority",
+    "A ban on all British shipping",
+    "Removal of colonial customs officers",
+    "Recognition of American independence"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 5"
+  },
+  {
+   "question": "Which trading corporation was the Tea Act designed to assist?",
+   "choices": [
+    "Royal African Company",
+    "Hudson's Bay Company",
+    "British East India Company",
+    "Virginia Company"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 5"
+  }
+ ]
+}

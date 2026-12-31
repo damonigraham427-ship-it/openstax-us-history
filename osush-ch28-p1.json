@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What name did Truman give his postwar domestic reform agenda?",
+   "choices": [
+    "Great Society",
+    "Fair Deal",
+    "New Frontier",
+    "New Freedom"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Which major Truman proposal failed to secure congressional approval?",
+   "choices": [
+    "A new Department of Defense",
+    "An interstate commerce law",
+    "A federal minimum wage increase",
+    "National health insurance"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "What Cold War strategy sought to prevent the expansion of Soviet geopolitical influence?",
+   "choices": [
+    "Appeasement",
+    "Containment",
+    "Rollback of all alliances",
+    "Mercantilism"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "What U.S. assistance program funded Western European economic reconstruction?",
+   "choices": [
+    "Dawes Plan",
+    "Social Security",
+    "Marshall Plan",
+    "Point Four's original domestic program"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Which object marked the Soviet Union's breakthrough in artificial satellite technology in 1957?",
+   "choices": [
+    "Sputnik 1",
+    "Vanguard 1",
+    "Explorer 1",
+    "Luna 2"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Where did the original mass-produced Levittown suburban development appear?",
+   "choices": [
+    "Montgomery County, Maryland",
+    "Orange County, California",
+    "Long Island, New York",
+    "Cook County, Illinois"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Which disc jockey helped popularize rhythm and blues as rock and roll?",
+   "choices": [
+    "Wolfman Jack",
+    "Johnny Carson",
+    "Dick Clark",
+    "Alan Freed"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 28"
+  },
+  {
+   "question": "Which civil-rights attorney argued Brown v. Board of Education and later joined the Supreme Court?",
+   "choices": [
+    "Thurgood Marshall",
+    "Hugo Black",
+    "John Marshall Harlan",
+    "Charles Evans Hughes"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 28"
+  }
+ ]
+}

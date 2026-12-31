@@ -1,0 +1,37 @@
+{
+ "questions": [
+  {
+   "question": "What broader attitude did the Indian Removal Act reflect?",
+   "choices": [
+    "Universal opposition to western settlement",
+    "Commitment to permanent tribal sovereignty",
+    "Widespread anti-Indigenous racism and demand for land",
+    "Efforts to end cotton plantations"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which party nominated the victorious William Henry Harrison in 1840?",
+   "choices": [
+    "Whig Party",
+    "Know-Nothing Party",
+    "Republican Party",
+    "Democratic Party"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 10"
+  },
+  {
+   "question": "Which trend ran contrary to the Jacksonian-era expansion of white male democracy?",
+   "choices": [
+    "Competition between Whigs and Democrats",
+    "More organized mass parties",
+    "Expansion of Black voting rights",
+    "Higher turnout"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 10"
+  }
+ ]
+}

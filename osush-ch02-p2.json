@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "What process brought maize to Europe and horses to the Americas?",
+   "choices": [
+    "Industrial Revolution",
+    "Columbian Exchange",
+    "Great Migration",
+    "Atlantic Charter"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 2"
+  },
+  {
+   "question": "Why did newly introduced Eurasian diseases devastate Indigenous American communities?",
+   "choices": [
+    "Little prior exposure and immunity",
+    "A continent-wide shortage of water",
+    "Exclusively urban living",
+    "An absence of agricultural settlements"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 2"
+  }
+ ]
+}

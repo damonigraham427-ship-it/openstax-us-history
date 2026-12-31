@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What diplomatic term did Kennedy use for the naval restrictions imposed during the Cuban Missile Crisis?",
+   "choices": [
+    "Quarantine",
+    "Occupation",
+    "Armistice",
+    "Embargo in perpetuity"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which voting barrier did Kennedy support removing through a constitutional amendment?",
+   "choices": [
+    "State boundaries for voting",
+    "Voter registration altogether",
+    "Age eighteen minimum voting qualification",
+    "Poll taxes in federal elections"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which Great Society program was created to finance medical care for qualifying low-income people?",
+   "choices": [
+    "Medicare",
+    "Head Start",
+    "Medicaid",
+    "Job Corps"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which 1968 offensive undermined American confidence in official claims of progress in Vietnam?",
+   "choices": [
+    "Operation Rolling Thunder",
+    "Tet Offensive",
+    "Battle of Dien Bien Phu",
+    "Easter Offensive"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "What form of direct action did Greensboro students use against a segregated lunch counter?",
+   "choices": [
+    "Freedom ride",
+    "Sit-in",
+    "Mass petition",
+    "Voter-registration drive"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which organization emerged in Oakland with a revolutionary, socialist-oriented platform and an emphasis on self-defense?",
+   "choices": [
+    "National Urban League",
+    "NAACP",
+    "Southern Christian Leadership Conference",
+    "Black Panther Party"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which Chicano activist founded Denver's Crusade for Justice?",
+   "choices": [
+    "Rodolfo Corky Gonzales",
+    "Bert Corona",
+    "Jose Angel Gutierrez",
+    "Cesar Chavez"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 29"
+  },
+  {
+   "question": "Which national student movement became prominent in opposition to the Vietnam War?",
+   "choices": [
+    "Young Americans for Freedom",
+    "Future Farmers of America",
+    "Students for a Democratic Society",
+    "National Honor Society"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 29"
+  }
+ ]
+}

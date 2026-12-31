@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What did Lincoln prioritize in his approach to Reconstruction?",
+   "choices": [
+    "Annexation of Mexico",
+    "Permanent military partition",
+    "Confederate debt guarantees",
+    "Restoring the Union"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "What issue was central to Radical Republican Reconstruction proposals in 1864–1865?",
+   "choices": [
+    "Protecting the rights of emancipated people",
+    "Repealing emancipation",
+    "Restoring former Confederate officials immediately",
+    "Recreating the old planter system"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "Which task was outside the Freedmen's Bureau's main responsibilities?",
+   "choices": [
+    "Helping reunite separated families",
+    "General tax collection",
+    "Supporting education",
+    "Overseeing labor agreements"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "Who spearheaded congressional adoption of the Fourteenth Amendment?",
+   "choices": [
+    "Radical Republicans",
+    "Southern Democratic legislators",
+    "President Johnson's cabinet",
+    "Former Confederate governors"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "Which amendment was not originally required for readmission under the 1867 Reconstruction Acts?",
+   "choices": [
+    "New state constitutions",
+    "Fifteenth Amendment",
+    "Fourteenth Amendment",
+    "Voting access for adult Black men"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "What statute was at the center of Johnson's impeachment dispute?",
+   "choices": [
+    "Homestead Act",
+    "Pacific Railroad Act",
+    "Morrill Land-Grant Act",
+    "Tenure of Office Act"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "Which tactic was not characteristic of Reconstruction-era white supremacist terror groups?",
+   "choices": [
+    "Attacking institutions serving freedpeople",
+    "Threatening civil-rights supporters",
+    "Petitioning Congress as their primary intimidation mechanism",
+    "Political violence against Black voters"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 16"
+  },
+  {
+   "question": "What term identified southern Democrats who worked to dismantle Reconstruction governments?",
+   "choices": [
+    "Redeemers",
+    "Carpetbaggers",
+    "Scalawags",
+    "Radical Republicans"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 16"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "questions": [
+  {
+   "question": "Which senator investigated wartime profiteering and championed neutrality in the 1930s?",
+   "choices": [
+    "Robert La Follette Jr.",
+    "Arthur Vandenberg",
+    "Gerald Nye",
+    "Hiram Johnson"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "What promise did major labor unions make to assist wartime industrial mobilization?",
+   "choices": [
+    "Require workers to live inside factory compounds",
+    "Eliminate all vacations indefinitely",
+    "Renounce all wages",
+    "Avoid work stoppages"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "What bilateral program recruited Mexican workers for U.S. agriculture?",
+   "choices": [
+    "Bracero Program",
+    "Good Neighbor Commission",
+    "Lend-Lease",
+    "Marshall Plan"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "What major strategic demand did Stalin make of his Western allies?",
+   "choices": [
+    "Transfer British colonies to the Soviet Union",
+    "Withdraw completely from Europe",
+    "Establish a second front in Western Europe",
+    "Recognize a separate fascist Germany"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 27"
+  },
+  {
+   "question": "Which Pacific island's airfields provided important support for American operations against Japan?",
+   "choices": [
+    "Hokkaido",
+    "Samoa",
+    "Midway",
+    "Iwo Jima"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 27"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "questions": [
+  {
+   "question": "Which innovation became commercially successful mainly after the late nineteenth century?",
+   "choices": [
+    "Sound motion pictures",
+    "Mechanical typewriters",
+    "Industrial sewing machines",
+    "Commercial frozen food"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 18"
+  },
+  {
+   "question": "What practical advantage made alternating current useful for distributing electricity?",
+   "choices": [
+    "Complete elimination of electrical hazards",
+    "Ability to operate without wires",
+    "Efficient transmission over longer distances",
+    "No need for generating stations"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 18"
+  },
+  {
+   "question": "Which railroad speculator gained notoriety through aggressive financial manipulation?",
+   "choices": [
+    "Andrew Mellon",
+    "Thomas Edison",
+    "Henry Ford",
+    "Jay Gould"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 18"
+  },
+  {
+   "question": "Which concept was an ideology rather than a business organization technique used by Rockefeller?",
+   "choices": [
+    "Control of competitors in the same industry",
+    "Control over supply and distribution",
+    "Social Darwinism",
+    "Corporate holding structures"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 18"
+  },
+  {
+   "question": "Which reduction in working hours became a major demand of organized labor?",
+   "choices": [
+    "Eight-hour working day",
+    "Three-day working week",
+    "One-hour working day",
+    "Six-month working year"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 18"
+  },
+  {
+   "question": "Which proposal is not listed in the chapter as a central Knights of Labor goal?",
+   "choices": [
+    "Abolition of convict labor",
+    "Worker-owned cooperative enterprises",
+    "Equal compensation for equal work",
+    "Graduated tax on personal income"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 18"
+  },
+  {
+   "question": "Which was not identified in the chapter as a principal explanation for the growth of mass consumption?",
+   "choices": [
+    "Mail-order retailing",
+    "Greater disposable income",
+    "Advertising campaigns",
+    "Credit purchases"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 18"
+  }
+ ]
+}

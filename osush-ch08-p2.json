@@ -1,0 +1,15 @@
+{
+ "questions": [
+  {
+   "question": "Francis Scott Key wrote his famous verses after observing which wartime episode?",
+   "choices": [
+    "Evacuation of Philadelphia",
+    "Battle of New Orleans",
+    "Surrender of Cornwallis",
+    "Defense of Baltimore's Fort McHenry"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 8"
+  }
+ ]
+}

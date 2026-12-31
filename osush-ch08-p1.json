@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which entitlement is not expressly protected by the original ten amendments?",
+   "choices": [
+    "Religious liberty",
+    "Public education",
+    "Jury trial",
+    "Freedom of expression"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "Which Hamiltonian proposal rewarded purchasers of depreciated government debt?",
+   "choices": [
+    "Funding outstanding obligations at face value",
+    "A ban on paper currency",
+    "A tariff on imported textiles",
+    "A government road-building scheme"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "Which outcome did Jay's Treaty not produce?",
+   "choices": [
+    "Intensification of partisan disagreement",
+    "A measure of commercial access to British islands",
+    "U.S. territorial ownership in the Caribbean",
+    "Settlement of certain outstanding debt disputes"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "What federal policy provoked resistance among western distillers?",
+   "choices": [
+    "A prohibition on wheat farming",
+    "A ban on local elections",
+    "An excise duty on distilled spirits",
+    "A direct tax on land acreage"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "Which foreign relationship dominated John Adams's presidency?",
+   "choices": [
+    "France",
+    "Mexico",
+    "Russia",
+    "Japan"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "Which episode began as an international diplomatic dispute rather than a domestic partisan confrontation?",
+   "choices": [
+    "Prosecution of Matthew Lyon",
+    "Hamilton-Burr duel",
+    "Dispute over Marbury's commission",
+    "XYZ Affair"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "What commercially vital location came under American control through the Louisiana Purchase?",
+   "choices": [
+    "Quebec City",
+    "New Orleans",
+    "Halifax",
+    "Havana"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 8"
+  },
+  {
+   "question": "What maritime grievance influenced Jefferson's decision to restrict overseas trade in 1807?",
+   "choices": [
+    "Spanish recognition of Texas independence",
+    "British seizure of American sailors and interference with shipping",
+    "A Danish ban on grain exports",
+    "French sale of Florida to Spain"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 8"
+  }
+ ]
+}

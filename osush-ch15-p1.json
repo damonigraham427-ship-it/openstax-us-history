@@ -1,0 +1,81 @@
+{
+ "questions": [
+  {
+   "question": "Which policy was not an objective of the Confederate constitutional system?",
+   "choices": [
+    "Preserving slavery",
+    "Continuing legal importation of enslaved people from abroad",
+    "Allowing slavery in Confederate territories",
+    "Protecting interstate slave commerce"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 15"
+  },
+  {
+   "question": "Which idea was absent from Crittenden's proposed sectional settlement?",
+   "choices": [
+    "Protecting existing slavery from congressional abolition",
+    "Preserving interstate slave trading",
+    "Admitting five Indigenous nations into the Confederacy",
+    "Extending the Missouri line westward"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 15"
+  },
+  {
+   "question": "Which advantage belonged chiefly to the Confederate strategy rather than the Union?",
+   "choices": [
+    "Greater industrial capacity",
+    "Fighting primarily on familiar defensive territory",
+    "More extensive rail infrastructure",
+    "Larger overall population"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 15"
+  },
+  {
+   "question": "Which resource was comparatively weak in the Confederacy?",
+   "choices": [
+    "Interior supply routes",
+    "Ability to defend home territory",
+    "Naval capacity",
+    "Resources of the Upper South"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 15"
+  },
+  {
+   "question": "Which step did the Union government not take in wartime mobilization?",
+   "choices": [
+    "Enact homestead legislation",
+    "Introduce conscription",
+    "Authorize federal paper currency",
+    "Conclude a military alliance with Britain"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 15"
+  },
+  {
+   "question": "Which was not a leading reason for resistance to Lincoln's 1864 reelection in the chapter?",
+   "choices": [
+    "His removal of McClellan as commander",
+    "Fears of excessive presidential authority",
+    "Suspension of habeas corpus",
+    "Opposition to emancipation"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 15"
+  },
+  {
+   "question": "What strategic purpose lay behind Sherman's campaign through Georgia?",
+   "choices": [
+    "Ending the Union naval blockade",
+    "Negotiating an international peace treaty",
+    "Undermining the Confederate capacity to sustain war",
+    "Establishing a western state government"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 15"
+  }
+ ]
+}

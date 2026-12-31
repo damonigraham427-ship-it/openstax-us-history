@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "What name describes the forced Atlantic crossing of captive Africans?",
+   "choices": [
+    "Northwest Passage",
+    "Great Awakening",
+    "Middle Passage",
+    "Overland Trail"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 3"
+  },
+  {
+   "question": "Which trade medium originated among Indigenous Americans rather than European merchants?",
+   "choices": [
+    "European copper cookware",
+    "Iron axes",
+    "Glass beads of European manufacture",
+    "Wampum"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 3"
+  }
+ ]
+}

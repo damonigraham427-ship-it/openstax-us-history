@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "What pledge did Carter famously make as a candidate in 1976?",
+   "choices": [
+    "He would never hold a press conference",
+    "He would abolish Congress",
+    "He would not lie to the American people",
+    "He would eliminate all taxes"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "What was a stated purpose of Carter-era industrial deregulation?",
+   "choices": [
+    "Increasing market competition",
+    "Establishing national monopolies",
+    "Ending commercial aviation",
+    "Prohibiting consumer choice"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 30"
+  }
+ ]
+}

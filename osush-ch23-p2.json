@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "Which development was not a main postwar destabilizing factor discussed in the chapter?",
+   "choices": [
+    "Red Scare hysteria",
+    "Influenza pandemic",
+    "Inflation and economic uncertainty",
+    "The women's liberation movement"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 23"
+  },
+  {
+   "question": "What broader injustice helped spark Chicago's 1919 racial violence?",
+   "choices": [
+    "A dispute about federal tariffs",
+    "Racial segregation at a public beach and the death of a Black teenager",
+    "Conflict over a presidential election",
+    "An overseas territorial dispute"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 23"
+  }
+ ]
+}

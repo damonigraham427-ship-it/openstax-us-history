@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which activist helped establish the American Indian Movement in Minneapolis?",
+   "choices": [
+    "Cesar Chavez",
+    "Tom Hayden",
+    "Russell Means",
+    "Dennis Banks"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "What did the 1973 Roe ruling historically establish before it was overturned in 2022?",
+   "choices": [
+    "A nationwide right to same-sex marriage",
+    "Constitutional protection for abortion access subject to a trimester framework",
+    "An absolute federal ban on abortion",
+    "A ban on divorce"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "What major diplomatic initiative did Nixon undertake in 1972?",
+   "choices": [
+    "A presidential visit to the People's Republic of China",
+    "Negotiation of the Marshall Plan",
+    "Recognition of the Confederacy",
+    "Withdrawal from the United Nations"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "Who did Nixon invoke through his appeal to the silent majority?",
+   "choices": [
+    "Americans who felt their views were being overlooked by visible protest movements",
+    "Foreign diplomats opposed to the United States",
+    "Only leaders of student radicals",
+    "All members of the antiwar New Left"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "What policy change prompted the 1970 demonstrations at Kent State?",
+   "choices": [
+    "The Paris Peace Accords",
+    "The end of military conscription",
+    "The withdrawal from all Southeast Asia",
+    "Expansion of the Vietnam conflict into Cambodia"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "Which congressional authorization was formally repealed in 1971 amid changing war politics?",
+   "choices": [
+    "Neutrality Act of 1937",
+    "Gulf of Tonkin Resolution",
+    "Lend-Lease Act",
+    "War Powers Resolution"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "Which 1975 international agreement addressed European security, existing boundaries, and human rights?",
+   "choices": [
+    "Camp David Accords",
+    "SALT II Treaty",
+    "Helsinki Final Act",
+    "Treaty of Rome"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 30"
+  },
+  {
+   "question": "Which participant in the Watergate story was a reporter rather than an indicted Nixon official?",
+   "choices": [
+    "John Mitchell",
+    "John Ehrlichman",
+    "H. R. Haldeman",
+    "Bob Woodward"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 30"
+  }
+ ]
+}

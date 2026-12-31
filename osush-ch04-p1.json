@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "What political change in 1660 ended England's republican interlude?",
+   "choices": [
+    "Parliament abolished monarchy",
+    "William III became king",
+    "Charles II returned as king",
+    "James II abdicated"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which religious tradition strongly shaped William Penn's colony?",
+   "choices": [
+    "Society of Friends",
+    "Roman Catholicism",
+    "Congregationalism",
+    "Anglicanism"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Why did Protestant subjects distrust James II?",
+   "choices": [
+    "They expected him to abolish the monarchy",
+    "They wanted a larger Catholic establishment",
+    "They feared that he would create a republic",
+    "They feared Catholic absolutism"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "What administrative arrangement unified several northern colonies under royal authority?",
+   "choices": [
+    "Albany Congress",
+    "Dominion of New England",
+    "Virginia Company",
+    "New England Confederation"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which uprising prompted South Carolina to adopt harsher slave laws in 1740?",
+   "choices": [
+    "Bacon's Rebellion",
+    "Shays' Rebellion",
+    "Stono Rebellion",
+    "Whiskey Rebellion"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "What allegation fueled New York's 1741 trials?",
+   "choices": [
+    "French traders attempting secession",
+    "A supposed conspiracy involving enslaved people to set fires and seize power",
+    "British merchants evading customs duties",
+    "Quakers refusing to pay rent"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which movement emphasized personal conversion and emotionally powerful preaching in colonial America?",
+   "choices": [
+    "First Great Awakening",
+    "Enlightenment",
+    "Social Gospel",
+    "Transcendentalism"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 4"
+  },
+  {
+   "question": "Which belief was not required by Enlightenment philosophy?",
+   "choices": [
+    "Reliance on observation",
+    "Confidence in reason",
+    "Belief in human progress",
+    "Rejection of all belief in God"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 4"
+  }
+ ]
+}

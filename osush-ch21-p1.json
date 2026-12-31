@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which corporation's business conduct was exposed by investigative journalist Ida Tarbell?",
+   "choices": [
+    "Western Union",
+    "U.S. Steel",
+    "Standard Oil",
+    "Ford Motor Company"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "Which reform was not a central focus of the mainstream Progressive movement?",
+   "choices": [
+    "Expanding democratic participation",
+    "Improving social conditions",
+    "Checking corporate power",
+    "Redistribution of agricultural land"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "Which method of choosing candidates did direct primaries challenge?",
+   "choices": [
+    "Judicial hearings",
+    "Selection by party conventions and political leaders",
+    "Presidential succession",
+    "The general election"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "Which reform belonged mainly to democratic participation rather than social-welfare reform?",
+   "choices": [
+    "Referendum",
+    "Educational improvements",
+    "Temperance initiatives",
+    "Safer workplaces"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "Which method was contrary to Booker T. Washington's accommodationist program?",
+   "choices": [
+    "Vocational training",
+    "Immediate organized demands for full civil rights",
+    "Strategic accommodation to white supremacy",
+    "Economic self-help"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "Which activists became known for maintaining suffrage demonstrations near the White House?",
+   "choices": [
+    "Mugwump reformers",
+    "Settlement house founders",
+    "Grange members",
+    "Silent Sentinels"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "How did Theodore Roosevelt begin intervening in the 1902 coal strike?",
+   "choices": [
+    "He banned all union bargaining",
+    "He immediately dissolved the union",
+    "He convened union leaders and mine owners for talks",
+    "He nationalized every mine permanently"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 21"
+  },
+  {
+   "question": "Which law under Taft expanded federal regulation of railroads and communications?",
+   "choices": [
+    "Mann-Elkins Act",
+    "Keating-Owen Act",
+    "Morrill Act",
+    "Sherman Silver Purchase Act"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 21"
+  }
+ ]
+}

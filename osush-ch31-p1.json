@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which party and ideological alignment characterized Reagan's earlier political career?",
+   "choices": [
+    "Communist Party member",
+    "Liberal Democrat",
+    "Socialist Party nominee",
+    "Progressive Republican from childhood"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "What informal term describes the claim that tax cuts for wealthier people will ultimately benefit others through economic activity?",
+   "choices": [
+    "Collective bargaining",
+    "Trickle-down economics",
+    "Price controls",
+    "Import substitution"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "Which personal presentation helped broaden Reagan's electoral appeal?",
+   "choices": [
+    "Persistent avoidance of audiences",
+    "Highly technical speeches without anecdotes",
+    "An exclusively academic speaking style",
+    "Conversational and approachable demeanor"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "Why did Schlafly's campaign oppose the ERA?",
+   "choices": [
+    "It argued that sex-specific legal benefits for women would disappear",
+    "It argued that women could not vote",
+    "It sought to abolish all family law",
+    "It demanded immediate passage of the ERA"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "Which Nicaraguan opposition group received support from the Reagan administration?",
+   "choices": [
+    "Sandinistas",
+    "FARC",
+    "Contras",
+    "Zapatistas"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "Iraq's invasion of which neighboring state precipitated the 1990 Gulf crisis?",
+   "choices": [
+    "Bahrain",
+    "Qatar",
+    "Kuwait",
+    "Oman"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "Which trade agreement linked the economies of the United States, Canada, and Mexico in the 1990s?",
+   "choices": [
+    "NAFTA",
+    "CAFTA-DR",
+    "Warsaw Pact",
+    "European Economic Community"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 31"
+  },
+  {
+   "question": "Which state's contested presidential vote count was central to Bush v. Gore?",
+   "choices": [
+    "Pennsylvania",
+    "Florida",
+    "Michigan",
+    "Ohio"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 31"
+  }
+ ]
+}

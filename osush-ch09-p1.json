@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "How did early American manufacturers acquire British textile-production designs?",
+   "choices": [
+    "The U.S. government imported complete mills from China",
+    "Parliament licensed patented machines to every American state",
+    "Mechanics and entrepreneurs reproduced designs they had memorized",
+    "French engineers invented the Lowell system in America"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Who made up much of the workforce at early Lowell factories?",
+   "choices": [
+    "Young women recruited from rural families and supervised closely",
+    "Independent urban shopkeepers",
+    "Plantation overseers",
+    "Retired sailors"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which destination typified internal migration in the early republic?",
+   "choices": [
+    "The Atlantic islands",
+    "The Arctic coast",
+    "The Ohio Valley and other western areas",
+    "The Canadian Maritimes"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which was not a principal cause of the 1819 economic crisis in the account?",
+   "choices": [
+    "Banks accumulating specie as an initial cause",
+    "Excessive state bank lending",
+    "Speculative credit expansion",
+    "Falling commodity prices"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which transport technology did Robert Fulton help commercialize?",
+   "choices": [
+    "Steam locomotives",
+    "Diesel tractors",
+    "Electric streetcars",
+    "Steamboats"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which technology emerged too late to drive the early nineteenth-century transport revolution?",
+   "choices": [
+    "Turnpikes",
+    "Internal combustion engine",
+    "Canals",
+    "Steam railways"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Why was the National Road important?",
+   "choices": [
+    "It connected Savannah to Havana",
+    "It made westward travel and transport easier",
+    "It replaced the Erie Canal",
+    "It linked California directly to Alaska"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 9"
+  },
+  {
+   "question": "Which social constituency became especially prominent in northern antislavery reform?",
+   "choices": [
+    "Royal governors",
+    "Slave-owning planters",
+    "Middle-class reformers",
+    "Southern cotton exporters"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 9"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "questions": [
+  {
+   "question": "Where did residents resist American occupation during the Mexican-American War?",
+   "choices": [
+    "Oregon and Idaho",
+    "Louisiana and Mississippi",
+    "California and New Mexico",
+    "Florida and Georgia"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "What principle would let territorial settlers vote on the status of slavery?",
+   "choices": [
+    "Popular sovereignty",
+    "Federal supremacy",
+    "Judicial review",
+    "Manifest destiny"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 11"
+  },
+  {
+   "question": "Which did the 1850 settlement not accomplish?",
+   "choices": [
+    "Admitting California without slavery",
+    "Strengthening fugitive-slave enforcement",
+    "Establishing self-determination for slavery in Utah and New Mexico",
+    "Ending slavery itself in the District of Columbia"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 11"
+  }
+ ]
+}

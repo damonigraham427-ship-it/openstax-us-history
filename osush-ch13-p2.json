@@ -1,0 +1,26 @@
+{
+ "questions": [
+  {
+   "question": "Why did the Grimké sisters' public speaking generate opposition among some abolitionists?",
+   "choices": [
+    "They addressed audiences containing both women and men",
+    "They defended slavery",
+    "They supported disfranchisement",
+    "They rejected public advocacy"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 13"
+  },
+  {
+   "question": "Which educator argued that women's teaching and domestic roles were especially important?",
+   "choices": [
+    "Sojourner Truth",
+    "Elizabeth Cady Stanton",
+    "Lucretia Mott",
+    "Catharine Beecher"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 13"
+  }
+ ]
+}

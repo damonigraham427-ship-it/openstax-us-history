@@ -1,0 +1,15 @@
+{
+ "questions": [
+  {
+   "question": "Which Arkansas governor resisted school desegregation at Little Rock in 1957?",
+   "choices": [
+    "George Wallace",
+    "Orval Faubus",
+    "Lester Maddox",
+    "Ross Barnett"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 28"
+  }
+ ]
+}

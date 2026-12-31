@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which population was not a major new westward migration group after 1870 in the chapter's account?",
+   "choices": [
+    "Northern European newcomers",
+    "Black Exodusters",
+    "Former Confederate slaveholders as a distinct mass migration",
+    "Chinese immigrants"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "Which federal law offered settlers public land for establishing a farm?",
+   "choices": [
+    "Clayton Act",
+    "Hatch Act",
+    "Dawes Act",
+    "Homestead Act"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "Which challenge was less typical than the others for an average Great Plains homesteader?",
+   "choices": [
+    "Scarce construction materials",
+    "Personal attack by Indigenous people",
+    "Crop-destroying insects",
+    "Drought"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "Which occupation was least directly affected by barbed-wire fencing?",
+   "choices": [
+    "Urban sex workers",
+    "Farmers",
+    "Cattle ranchers",
+    "Cowhands"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "Which group provided important traditions of horsemanship and cattle handling to American ranching?",
+   "choices": [
+    "Pennsylvania mill hands",
+    "Mexican vaqueros",
+    "French fur voyageurs",
+    "British naval officers"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "Which was not a dominant federal policy toward Indigenous nations during western expansion?",
+   "choices": [
+    "Violent destruction of communities",
+    "Forced relocation",
+    "Coercive assimilation",
+    "Conciliation as a consistent general strategy"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "Which economic lure first brought large numbers of Chinese newcomers to California in the mid-nineteenth century?",
+   "choices": [
+    "Federal civil service jobs",
+    "Free university tuition",
+    "Prospects of finding gold",
+    "Large-scale southern textile work"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 17"
+  },
+  {
+   "question": "What mechanism dispossessed many Hispanic landowners following American expansion?",
+   "choices": [
+    "The termination of European trade",
+    "Seizure and loss of land claims",
+    "Universal voluntary relocation",
+    "A ban on Spanish shipping"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 17"
+  }
+ ]
+}

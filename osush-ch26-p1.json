@@ -1,0 +1,81 @@
+{
+ "questions": [
+  {
+   "question": "How did Roosevelt approach presenting detailed recovery policies during the presidential transition?",
+   "choices": [
+    "He canceled his planned inauguration",
+    "He waited until assuming office before implementing his program",
+    "He enacted a federal budget as president-elect",
+    "He joined Hoover's cabinet"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 26"
+  },
+  {
+   "question": "Which later monetary change was not among Roosevelt's earliest campaign recovery proposals?",
+   "choices": [
+    "Public works employment",
+    "Aid for agricultural producers",
+    "Abandoning the gold standard",
+    "Regulation of industry"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 26"
+  },
+  {
+   "question": "Which requirement was not a central part of the industrial codes under the NIRA?",
+   "choices": [
+    "Mandatory reinvestment of business profits",
+    "Industry price agreements",
+    "Production controls",
+    "Recognition of collective bargaining"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 26"
+  },
+  {
+   "question": "What was the principal benefit the Civil Works Administration offered?",
+   "choices": [
+    "Federal pensions for all retirees",
+    "Temporary paid public employment",
+    "Bank deposit insurance",
+    "Mortgage insurance for investors"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 26"
+  },
+  {
+   "question": "Which federal youth program was Mary McLeod Bethune closely associated with?",
+   "choices": [
+    "Federal Housing Administration",
+    "Civilian Conservation Corps",
+    "Tennessee Valley Authority",
+    "National Youth Administration"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 26"
+  },
+  {
+   "question": "Which proposal for pensions for older Americans influenced the Social Security debate?",
+   "choices": [
+    "Townsend Plan",
+    "Dawes Plan",
+    "Marshall Plan",
+    "Morgenthau Plan"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 26"
+  },
+  {
+   "question": "Which major New Deal agency explicitly employed women on its relief projects?",
+   "choices": [
+    "Federal Deposit Insurance Corporation",
+    "Works Progress Administration",
+    "Agricultural Adjustment Administration",
+    "National Recovery Administration"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 26"
+  }
+ ]
+}

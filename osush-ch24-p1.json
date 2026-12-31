@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Which 1927 feature signaled the commercial arrival of synchronized spoken dialogue in cinema?",
+   "choices": [
+    "Metropolis",
+    "The General",
+    "The Gold Rush",
+    "The Jazz Singer"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What household technology brought live sporting events to a mass national audience?",
+   "choices": [
+    "Vacuum cleaner",
+    "Electric refrigerator",
+    "Radio",
+    "Phonograph cylinders"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Who completed the celebrated first solo nonstop transatlantic flight?",
+   "choices": [
+    "Charles Lindbergh",
+    "Glenn Curtiss",
+    "Wilbur Wright",
+    "Amelia Earhart"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What subject was at the center of Tennessee's 1925 Scopes trial?",
+   "choices": [
+    "Astronomy",
+    "Evolution by natural selection",
+    "The history of the American Revolution",
+    "Classical literature"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Which former baseball player became a nationally prominent revival preacher?",
+   "choices": [
+    "Babe Ruth",
+    "Jack Dempsey",
+    "Billy Sunday",
+    "Walter Johnson"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Whose psychological theories about unconscious desires contributed to changing attitudes toward sexuality?",
+   "choices": [
+    "Jane Addams",
+    "Sigmund Freud",
+    "John Dewey",
+    "Herbert Spencer"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What constitutional proposal did Alice Paul advance after the Nineteenth Amendment?",
+   "choices": [
+    "Equal Rights Amendment",
+    "Prohibition Amendment",
+    "Balanced Budget Amendment",
+    "Direct Election Amendment"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "Which Sinclair Lewis novel lampooned middle-class commercial conformity?",
+   "choices": [
+    "The Age of Innocence",
+    "The Grapes of Wrath",
+    "Arrowsmith",
+    "Babbitt"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 24"
+  }
+ ]
+}

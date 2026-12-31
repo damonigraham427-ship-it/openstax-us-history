@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "Why was the U.S. initially reluctant to pursue extensive overseas empire after the Civil War?",
+   "choices": [
+    "Membership in the League of Nations",
+    "The absence of trade with other nations",
+    "A permanent constitutional ban",
+    "The demands of domestic Reconstruction"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Which proposal did Alfred Thayer Mahan not regard as a central requirement for naval empire?",
+   "choices": [
+    "Reopening the continental frontier",
+    "A canal between oceans",
+    "A powerful fleet",
+    "Overseas bases"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Which objection was not a typical argument made by the Anti-Imperialist League?",
+   "choices": [
+    "Conflict with republican self-government",
+    "Racial prejudice about annexed populations",
+    "Imminent foreign invasion of the continental United States",
+    "Competition from overseas labor"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Why did American exporters expect to prosper under equal commercial access to China?",
+   "choices": [
+    "American ownership of every Chinese port",
+    "A ban on European commerce",
+    "Exclusive control of all Chinese customs revenue",
+    "Competitive prices and quality of manufactured goods"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "How did the United States participate in the international response to the Boxer uprising?",
+   "choices": [
+    "It recognized the Boxers as China's government",
+    "It joined the multinational intervention against the rebels",
+    "It transferred Hong Kong to Beijing",
+    "It severed all contact with China"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Why did Colombia reject the proposed canal treaty?",
+   "choices": [
+    "It had already transferred all territory to France",
+    "It insisted on a route through Canada",
+    "Its government considered the financial terms insufficient",
+    "It accepted the terms without objection"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "What authority did the Roosevelt Corollary claim for Washington?",
+   "choices": [
+    "Intervention in Latin American countries under certain circumstances",
+    "Abolition of the Monroe Doctrine",
+    "Transfer of Latin American territory to Europe",
+    "Permanent withdrawal from hemispheric affairs"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 22"
+  },
+  {
+   "question": "Why did some countries resist Taft's dollar diplomacy?",
+   "choices": [
+    "They refused to participate in any international trade",
+    "They feared increased American control over their affairs",
+    "They sought control of U.S. currency production",
+    "They wanted to eliminate banking worldwide"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 22"
+  }
+ ]
+}

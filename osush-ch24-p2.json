@@ -1,0 +1,37 @@
+{
+ "questions": [
+  {
+   "question": "Who headed the Republican ticket in 1920?",
+   "choices": [
+    "Theodore Roosevelt",
+    "Charles Evans Hughes",
+    "Warren G. Harding",
+    "Robert La Follette"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What cabinet portfolio had Albert B. Fall held when implicated in the Teapot Dome affair?",
+   "choices": [
+    "Labor",
+    "Interior",
+    "Agriculture",
+    "State"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 24"
+  },
+  {
+   "question": "What public reputation characterized Calvin Coolidge's leadership?",
+   "choices": [
+    "Taciturnity and restrained government activism",
+    "Aggressive expansion of federal welfare",
+    "An extensive anti-business regulatory campaign",
+    "Constant public flamboyance"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 24"
+  }
+ ]
+}

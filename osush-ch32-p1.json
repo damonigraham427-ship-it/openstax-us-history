@@ -1,0 +1,92 @@
+{
+ "questions": [
+  {
+   "question": "At which overseas U.S. naval base was the post-9/11 detention camp established?",
+   "choices": [
+    "Diego Garcia",
+    "Rota",
+    "Pearl Harbor",
+    "Guantanamo Bay"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "Which intelligence agency was associated with the warrantless domestic surveillance controversy?",
+   "choices": [
+    "Federal Aviation Administration",
+    "Federal Emergency Management Agency",
+    "National Security Agency",
+    "National Park Service"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "Which major investment bank entered bankruptcy in September 2008?",
+   "choices": [
+    "Morgan Stanley",
+    "Lehman Brothers",
+    "JPMorgan Chase",
+    "Goldman Sachs"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "What describes a subprime mortgage in the context of the financial crisis?",
+   "choices": [
+    "A home loan made to a borrower assessed as higher credit risk",
+    "A loan made only to borrowers with exceptional credit",
+    "A government guarantee of profits",
+    "A corporate stock dividend"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "Which state passed a law used to end Tucson's Mexican American studies program?",
+   "choices": [
+    "Oregon",
+    "Colorado",
+    "Nevada",
+    "Arizona"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "Which state first began issuing marriage licenses to same-sex couples in 2004?",
+   "choices": [
+    "California",
+    "Massachusetts",
+    "Vermont",
+    "New Jersey"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "When did United States v. Windsor invalidate the federal definition of marriage in DOMA?",
+   "choices": [
+    "2004",
+    "2015",
+    "2013",
+    "2010"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 32"
+  },
+  {
+   "question": "Which was not an explicit principal objective of the Affordable Care Act?",
+   "choices": [
+    "Increasing healthcare-sector employment as a standalone goal",
+    "Expanding insurance access",
+    "Improving affordability",
+    "Reducing growth in healthcare costs"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 32"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "questions": [
+  {
+   "question": "Which development was not a major consequence attributed to the cotton economy in the chapter?",
+   "choices": [
+    "Growing northern textile production",
+    "A surge in U.S. trade specifically with France and Spain",
+    "Growth of antebellum ports",
+    "Expansion of slavery"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 12"
+  },
+  {
+   "question": "How did the federal prohibition of overseas slave imports affect the slave economy?",
+   "choices": [
+    "It stimulated a large interstate market in enslaved people",
+    "It made northern factories close",
+    "It eliminated cotton exports",
+    "It ended slavery throughout the South"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 12"
+  },
+  {
+   "question": "Under antebellum slave law, how were enslaved people legally classified?",
+   "choices": [
+    "Voting citizens",
+    "Independent employees",
+    "Property",
+    "Tenants with equal contractual rights"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 12"
+  },
+  {
+   "question": "Which category included the greatest number of white southern households?",
+   "choices": [
+    "Those owning no enslaved people",
+    "Those owning ten to twenty enslaved people",
+    "Those owning fifty or more enslaved people",
+    "Those owning more than one hundred enslaved people"
+   ],
+   "answer": 0,
+   "chapter": "Chapter 12"
+  },
+  {
+   "question": "Which Calhoun doctrine would give organized sectional minorities a veto over majority decisions?",
+   "choices": [
+    "Popular election",
+    "Concurrent majority",
+    "Judicial supremacy",
+    "Free labor"
+   ],
+   "answer": 1,
+   "chapter": "Chapter 12"
+  },
+  {
+   "question": "What motivated proslavery supporters of private overseas military expeditions?",
+   "choices": [
+    "Founding antislavery republics",
+    "Ending territorial expansion",
+    "Acquiring additional territories for slaveholding states",
+    "Closing Caribbean trade"
+   ],
+   "answer": 2,
+   "chapter": "Chapter 12"
+  },
+  {
+   "question": "Which island did the Ostend Manifesto propose acquiring?",
+   "choices": [
+    "Haiti",
+    "Jamaica",
+    "Puerto Rico",
+    "Cuba"
+   ],
+   "answer": 3,
+   "chapter": "Chapter 12"
+  }
+ ]
+}
